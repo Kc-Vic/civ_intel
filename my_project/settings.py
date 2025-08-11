@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-(k)52xbnhrt!$kn)#+^6vm0(5fa0rd*0!phk*g2rkhhu7+k266
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [,'.herokuapp.com']
 
 
 # Application definition
@@ -37,6 +37,7 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    'CivIntel', # Custom app for Civilian Intelligence
 ]
 
 MIDDLEWARE = [
